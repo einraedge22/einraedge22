@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+My name is Einra Dizon. I am currently a senior at Sierra Vista High School who studies the concepts of Cybersecurity. I took this class because of my interest in technology; however, I was offered even more beyond technology itself.
+
+The skill I am currently focused on is prepping for the Security+ program; afterwards, focus on courses that expand more in information technology
+
+The tools I am interested in understanding are Cisco Packet Tracer and Wireshark!
+
+I am always looking to extend my skills for someone else or an entry-level job; you can contact me at this email: einra.2347887@nv.ccsd.net
+
+Thank you for taking the time to read this!
+
 <!--
 **einraedge22/einraedge22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
